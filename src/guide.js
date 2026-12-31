@@ -14,9 +14,10 @@ export const caseGuide=(id,t)=>{
  ${entry('forecast','Choose how to compete','Pick one of three responses. Use Forecast to compare income, credit costs and capital. Try a rate shock before you commit.')}
  ${entry('calendar','End the quarter','An event tests this decision and past choices. The board intervenes if CET1 falls below 11.5% or trust falls below 50. Review the first year after four quarters and download your memo after eight.')}
  <p class="fine">The first simulated quarter covers November 2026 through January 2027. The case uses public information through ${snapshot}. Client trust starts at an assumed 76/100. Every decision and outcome is hypothetical.</p>
+ <p>Switch games with the tabs above the scorecard. Each mission saves separately. Play all four in order to carry outcomes into the next team’s work.</p>
  <p class="fine">Use keys 1–3 for responses, B for the briefing, F for forecast, M for markets, G for goals and ? for help. Escape closes a panel. Progress stays on this device when storage is available.</p>`}
  if(id==='about')return {title:'Northern Ledger',kicker:'Canadian G-SIB · '+snapshot,body:`
- <p>What does it cost to keep a customer? Lead a fictional Canadian G-SIB through eight quarters of lending, credit, capital and client decisions.</p>
+ <p>What does it cost to keep a customer? Lead a Canadian G-SIB for eight quarters, or work through four missions on digital insurance, AI, people and technology.</p>
  <p>${disclosure} This game provides no financial advice. No personal or banking information is required.</p>
  <h3>Where the public record ends</h3>
  <p>The opening financial measures describe an invented FY2026 balance sheet. Client trust, regional budgets, scoring targets, projected rates and all later bank results are game inputs or outputs.</p>

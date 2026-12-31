@@ -1,7 +1,7 @@
 import { build } from 'esbuild'
 import { cp, mkdir, readFile,writeFile } from 'node:fs/promises'
 const ENC='utf8'
-const files=['art/canada.webp','art/cities.webp','art/year1.webp','art/year2.webp','fonts/dm.woff2','fonts/news.woff2','leaf.svg']
+const files=['art/chapters.webp','art/canada.webp','art/cities.webp','art/year1.webp','art/year2.webp','fonts/dm.woff2','fonts/news.woff2','leaf.svg']
 await mkdir('output',{recursive:true})
 await cp('public','dist',{recursive:true})
 const compiled=await build({entryPoints:['src/main.js'],format:'iife',bundle:true,target:'es2021',minify:true,legalComments:'none',write:false})

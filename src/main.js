@@ -1,3 +1,4 @@
+import {initStudio,navigation} from './studio.js'
 import {isCase,campaignName} from './edition.js'
 import {dispatch,briefPages,current} from './brief.js'
 import { markets,events,quarters } from './campaign.js'
@@ -26,7 +27,7 @@ function tell(message,visual=true){
  notice=setTimeout(()=>toast.classList.remove('show'),2500)
 }
 function addHeader(){
- hud.innerHTML=header(s)+meterBar(s)+(isCase?dispatch(s):'')
+ hud.innerHTML=header(s)+(isCase?navigation('bank'):'')+meterBar(s)+(isCase?dispatch(s):'')
 }
 function drawMap(){
  atlas.className='atlas '+s.view+(s.zoom>1&&s.view==='map'?' zoomed':'')
@@ -234,6 +235,7 @@ function handle(action,index,sector,keyed){
  }
 }
 document.addEventListener('click',e=>{
+ if(by('game').hidden)return
  if(cancelClick&&e.detail>0){cancelClick=false;return}
  if(e.target===sheet){
   const r=sheet.getBoundingClientRect()
@@ -246,6 +248,7 @@ document.addEventListener('click',e=>{
 })
 sheet.addEventListener('cancel',e=>{e.preventDefault();back()})
 document.addEventListener('keydown',e=>{
+ if(by('game').hidden)return
  if(e.key==='Escape'&&sheet.open){
     e.preventDefault()
     if(!e.repeat)back()
@@ -302,14 +305,31 @@ function openLink(){
  if(id==='experiment')show(id,{sample:true,mode:'classic',turn:0})
  else show(id,id==='story'?0:undefined)
 }
-window.addEventListener('hashchange',()=>{
- if(isCase===(location.hash==='#original'))location.reload()
- else if(isCase&&links.has(location.hash))openLink()
+const missions=initStudio({storage:store,sound,volume:()=>s.sound,toggle:()=>handle('sound'),tell})
+function route(initial=false){
+ if(!initial&&isCase===(location.hash==='#original')){location.reload();return}
+ if(isCase&&missions.matches(location.hash)){
+  if(sheet.open)closePanel(false)
+  by('game').hidden=true
+  missions.show(location.hash)
+  return
+ }
+ if(by('game').hidden){
+  missions.hide();by('game').hidden=false
+  window.scrollTo({top:0,behavior:'instant'})
+  document.title='Northern Ledger · Canadian G-SIB · '+(ended(s.bank)?'Board report':quarters[s.bank.t])
+  by('headline')?.focus({preventScroll:true})
+  initial=true
+ }
+ if(initial){
+  if(s.result)show('result')
+  else if(ended(s.bank))show('final')
+ }
+ if(isCase&&links.has(location.hash))openLink()
  else if(briefPages.includes(page())||page()==='experiment')back()
-})
+}
+window.addEventListener('hashchange',()=>route())
 window.addEventListener('resize',()=>{if(s.zoom!==1)reposition()})
 paint()
 persistNow()
-if(s.result)show('result')
-else if(ended(s.bank))show('final')
-openLink()
+route(true)

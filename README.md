@@ -1,98 +1,73 @@
-# Northern Ledger · Canadian Banking Strategy Game
+# Northern Ledger
 
-[**Play in your browser**](https://northern-ledger.gargpulkit19.chatgpt.site/) · [Try the worked example](https://northern-ledger.gargpulkit19.chatgpt.site/#case-study) · [Read the one-page case](docs/mortgage-renewal-case.pdf) · [View a sample board memo](docs/sample-board-memo.pdf)
+**A Canadian banking strategy game.** Lead a fictional global systemically important bank (G-SIB) through eight quarters, or follow a single service across four roles in the Strategy Journey.
 
-Run a Canadian bank for eight quarters. Choose where to invest, decide which risks to take and defend your results to the board. Can you grow the loan book while preserving capital and client trust?
+[**Play in your browser**](https://northern-ledger.gargpulkit19.chatgpt.site/) · [**Start the strategy journey**](https://northern-ledger.gargpulkit19.chatgpt.site/#journey) · [Try a worked case](https://northern-ledger.gargpulkit19.chatgpt.site/#case-study)
 
-[![Northern Ledger opening screen with six Canadian markets, five financial indicators and three mortgage renewal strategies](public/preview.jpg)](https://northern-ledger.gargpulkit19.chatgpt.site/)
+[![Northern Ledger. Choose a Canadian market and a response to the mortgage renewal decision.](public/preview.jpg)](https://northern-ledger.gargpulkit19.chatgpt.site/)
 
-The game uses fictional FY2026 bank figures and public Canadian economic data. The trust score, decisions and every quarter of FY2027–28 are simulated.
+## Who gets mortgage relief?
 
-## The first decision
+In the first quarter, $96 billion of the bank’s mortgages come up for renewal. The average monthly increase is $80. For 9% of the balance the increase exceeds $500. Would you match rival rates, offer targeted relief or protect your margin?
 
-In this fictional portfolio, C$96 billion of mortgages renew in 2027. Payments rise **C$80** a month on average. On 9% of the balance, or C$8.64 billion, payments rise by more than **C$500**.
+Choose where to invest a $100 million market budget. Then decide how the bank should respond. In eight quarters the board will judge loan growth, profitability, capital, credit losses and client trust. You need four of five goals, including the closing capital ratio. Try the downturn to find out what breaks under pressure.
 
-Do you match a competitor’s rates for everyone, offer targeted relief or hold your pricing? The option that retains the most loans can also give up margin on customers who would have stayed anyway.
+The [interactive comparison](https://northern-ledger.gargpulkit19.chatgpt.site/#case-study) lets you change any one decision while keeping the other seven fixed. See how the difference in interest income, credit provisions, costs, fees and tax reaches the bottom line.
 
-<details>
-<summary><strong>See what happens when you change only the first decision</strong></summary>
+[Mortgage case · one page](docs/mortgage-renewal-case.pdf) · [Sample bank memo](docs/sample-board-memo.pdf) · [Policy briefing](https://northern-ledger.gargpulkit19.chatgpt.site/#canada)
 
-The [worked example](https://northern-ledger.gargpulkit19.chatgpt.site/#case-study) holds all eight regional allocations and the next seven decisions fixed. Select **Downturn** to see how the same choices perform in a weaker economy.
+## Four roles, one bank
 
-| Simulated outcome | Targeted relief | Match rival rates |
-| --- | ---: | ---: |
-| Two-year net income, base case | C$50,233M | C$49,261M |
-| Loan growth | 15.96% | 16.24% |
-| Average return on equity | 17.54% | 17.21% |
-| Average loan provision rate | 33.9 bps | 36.3 bps |
-| Closing common equity Tier 1 ratio | 12.94% | 12.88% |
-| Closing client trust | 92 / 100 | 88 / 100 |
-| Board targets met, base case | 5 of 5 | 5 of 5 |
-| Board targets met, downturn | 5 of 5 | 3 of 5 |
+[![Strategy Journey. Four illustrated roles in digital insurance, AI strategy, people and technology.](docs/images/journey.png)](https://northern-ledger.gargpulkit19.chatgpt.site/#journey)
 
-In this example, targeted relief gives up some growth and earns C$972M more over two years. That difference depends on the model’s assumptions about pricing, arrears and retention. [See the earnings calculation](docs/MODEL.md#reproduce-the-mortgage-example) or [review the comparison code](src/experiment.js).
+Choose a [linked journey](https://northern-ledger.gargpulkit19.chatgpt.site/#journey/play) or start an individual mission. Each has four decisions, a budget, three targets and a practical exercise with adjustable assumptions.
 
-</details>
+| Role | Decision | Practice |
+|---|---|---|
+| [Digital insurance](https://northern-ledger.gargpulkit19.chatgpt.site/#insurance) | A photo disappears during a mobile claim. Is the service ready to launch? | Balance reliable uploads and callback capacity. |
+| [AI strategy](https://northern-ledger.gargpulkit19.chatgpt.site/#ai) | Staff save nine minutes per task. How much is that actually worth? | Calculate useful time after review costs and spare capacity. |
+| [People & HR](https://northern-ledger.gargpulkit19.chatgpt.site/#people) | Two teams rely on the same backup. Who can lead the next shift? | Release staff for training without leaving shifts uncovered. |
+| [Technology](https://northern-ledger.gargpulkit19.chatgpt.site/#technology) | A payments supplier misses its recovery window before payroll. What gets funded? | Restore service within two hours, including reconciliation. |
 
-## How to play
+In the linked run, complete claims make AI review easier, adoption frees up training time and trained successors improve service recovery. Finish to download a four-chapter board memo, compare an alternative and replay any earlier decision.
 
-1. **Read the briefing.** Each decision starts with a fictional case or public policy development. Later quarters cover deposits, supplier credit, AI controls, trade, fraud, wealth management and capital returns.
-2. **Pick a market.** Allocate C$100M to one of six regions. Switch to Sectors to compare local employment and industry mix. Repeated visits reduce new lending.
-3. **Compare three responses.** Use Forecast to test a 50 basis point rate shift or a one-quarter stress before committing.
-4. **Close the quarter.** Review the income statement and capital calculation. Earlier choices affect later events. At the fourth close, compare your first year with FY2026.
-5. **Defend the result.** Meet four of five targets, including closing CET1 of at least 12.5%. The board intervenes early below 11.5% CET1 or 50 trust. Print the board memo or use **Test one change** to replay a decision.
+[Journey guide · one page](docs/strategy-journey.pdf) · [Sample journey memo](docs/sample-journey-memo.pdf) · [AI value exercise](docs/images/ai-value.png) · [Mobile view](docs/images/journey-mobile.png)
 
-| Explore Canadian markets | Test funding and credit risk |
-| --- | --- |
-| [![Regional employment by industry](docs/images/sectors.png)](docs/images/sectors.png) | [![Forecast showing a higher policy rate and credit stress](docs/images/stress.png)](docs/images/stress.png) |
+## Controls and saves
 
-Play with a mouse, keyboard or [touchscreen](docs/images/game-mobile.png). Use **1–3** to select a response, **B** for the briefing, **F** for the forecast, **M** for markets, **G** for goals, **H** or **?** for help and **Escape** to return.
+- Use touch or a mouse, or navigate with Tab and Enter. Keys 1–3 select a response. Escape closes a panel. H opens help.
+- In the bank game, B opens the briefing, M selects a market, F opens forecasts and G shows board goals. Try ±50 basis points without changing the played rate.
+- In a mission, Q, W and E assign the team. Check the projected effects, then commit the decision.
+- No sign-in is required. Saves stay in the current browser when local storage is available. The bank, each single mission, the journey and the [original historical campaign](https://northern-ledger.gargpulkit19.chatgpt.site/#original) have independent progress.
+- Download a board memo as standalone HTML. Open it in a browser to print or save as PDF.
 
-The menu includes a harder Downturn scenario and the [original 2024–25 fictional bank](https://northern-ledger.gargpulkit19.chatgpt.site/#original). The two editions have separate browser saves. The worked example leaves both untouched.
+## Evidence and assumptions
 
-## Public data and assumptions
+The economic setting uses a **30 December 2026** research snapshot. It draws on the Bank of Canada, Statistics Canada, OSFI and the Prime Minister of Canada. The balance sheet, performance history, characters, budgets, scoring targets and future events are fictional. The game is independent and provides no financial or regulatory advice.
 
-The December 30, 2026 edition uses a fixed research snapshot. The opening balance sheet is dated October 31, 2026. Policy changes and estimates are dated separately in the briefing.
+- [Model and scoring](docs/MODEL.md) · [Official sources and reproduction](docs/SOURCES.md) · [Original campaign](docs/ORIGINAL.md)
+- [Annual figures](docs/images/annual.png) · [Sector map](docs/images/sectors.png) · [Stress test](docs/images/stress.png) · [Worked comparison](docs/images/example.png) · [Bank on mobile](docs/images/game-mobile.png)
 
-| Explore | What you can check |
-| --- | --- |
-| [Simulated results](https://northern-ledger.gargpulkit19.chatgpt.site/#results) | Nine simulated measures across FY2024–26 and four FY2026 quarters, with a breakdown of the earnings increase by business |
-| [Canada briefing](https://northern-ledger.gargpulkit19.chatgpt.site/#canada) | The Bank of Canada’s December decision, its deliberations and public statements from the Prime Minister’s Office on trade and industrial financing |
-| [Source register](docs/SOURCES.md) | All 16 references, definitions, dates, reconciliations and Statistics Canada employment data |
-| [Financial model](docs/MODEL.md) | Lending, margins, provisions, capital, stress scenarios and scoring |
-| [Original campaign](docs/ORIGINAL.md) | Historical inputs and assumptions for the 2024–25 game |
+## Run locally
 
-<details>
-<summary>Preview the earnings explorer and interactive case</summary>
-
-[![Simulated annual net income by fiscal year and the financial metric selector](docs/images/annual.png)](https://northern-ledger.gargpulkit19.chatgpt.site/#results)
-
-[![Interactive comparison of two simulated mortgage strategies](docs/images/example.png)](https://northern-ledger.gargpulkit19.chatgpt.site/#case-study)
-
-</details>
-
-## Build and test
-
-The game uses HTML, CSS, JavaScript modules, D3 Hierarchy and esbuild. It runs entirely in the browser. Progress and high scores stay in local storage when available. No account or personal banking information is required.
-
-Use Node.js 22.12 or newer, npm and Chromium.
+Use Node.js 22.12 or later. The static site and single-file edition share the same HTML, CSS, JavaScript, fonts and artwork.
 
 ```sh
 npm ci
 npm run build
-npm test
-npm run test:play
-npm run balance -- 50000
 ```
 
-Open `output/Northern-Ledger.html` directly for offline play, or serve `dist/` with a static host. The offline build includes the art, fonts, financial data and simulation. Original source links require internet access.
+Open **output/Northern-Ledger.html** to play offline, or serve **dist/** with a static server. Public reference links require a connection. No application server, account, API key or remote asset host is needed.
 
-Playwright uses `CHROMIUM_PATH`, `/usr/bin/chromium` or its own installed browser. If needed, run `npx playwright install chromium` before `npm run test:play`. The suite covers keyboard and emulated touch controls, save recovery, scoring, comparisons, replay, printing, accessibility and responsive layout. The balance run samples 50,000 strategies per mode using a fixed seed.
+```sh
+npm test
+npm run balance -- 50000
+npm run balance:missions
+npm run test:play
+```
 
-The browser and balance runner default to the G-SIB case. Set `LEDGER_EDITION=bank` before directly importing the new engine in Node. Use `LEDGER_EDITION=original npm run balance -- 50000` for the original campaign.
+Playwright uses the built offline HTML. It looks for system Chromium at /usr/bin/chromium, an executable supplied via CHROMIUM_PATH, or Playwright’s installed Chromium. If needed, run npx playwright install chromium first. Set EVIDENCE to an output directory to capture screenshots and sample reports.
 
-[Implementation milestones](PLAN.md) · [Development guide](AGENTS.md) · [Tests](tests)
+The model tests enumerate 23,409 legal single-mission paths. The browser suite covers input, accessibility, breakpoints, live projections, replay, local recovery, both bank difficulties, all four roles, the full journey, memo downloads and PDF pagination.
 
-## Credits
-
-The sector view draws inspiration from [Andrej Karpathy’s US Job Market Visualizer](https://github.com/karpathy/jobs). Original map, city and scenario art was generated with ImageGen using [Natural Earth](https://www.naturalearthdata.com/) geography for orientation. City markers represent regional markets. [Licence notices](public/licenses) cover Newsreader, DM Sans, Lucide and D3 Hierarchy.
+Built with browser APIs, Web Audio, D3 hierarchy, Lucide, esbuild, original ImageGen artwork, DM Sans and Newsreader. [Licence notices](public/licenses/) · [Milestones](PLAN.md) · [Development rules](AGENTS.md)

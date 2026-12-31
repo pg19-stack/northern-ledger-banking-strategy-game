@@ -60,9 +60,29 @@ Open [the worked example](https://northern-ledger.gargpulkit19.chatgpt.site/#cas
 
 Targeted relief produces $50,233M of cumulative income versus $49,261M. The $972M difference combines $584M more net interest income, $210M more other income and $597M lower provisions, offset by $145M of costs and $274M of tax. The comparison replays each path and stops both at the earlier intervention if needed. The income advantage is conditional on this model’s assumptions. A real pilot would need a comparable control group, tested retention and loss estimates and the cost of serving each customer.
 
+## Four strategy missions
+
+A mission consists of four rounds. Select one of three investments and assign one already-funded specialist team. The team adds the displayed effect to its indicator. The budget automatically reserves the minimum affordable cost of all later rounds. The projection combines the selected effects, then an event can alter the realized outcome. Percentages and trust indices stay within 0–100. Dollar benefits are nonnegative.
+
+| Mission | Budget | Three closing goals |
+|---|---:|---|
+| Digital insurance | $34M | 76% digital completion, 86% complete files, 81 trust |
+| AI strategy | $72M | $50M annual net benefit, 80% review coverage, 61% active use |
+| People & HR | $42M | 74% ready successors, 91% shift coverage, 81 employee trust |
+| Technology | $100M | 69% legacy work retired, 84% recovery tests passed, 86 service confidence |
+
+The AI benefit is an annual flow net of recurring costs. Its one-time delivery budget is a separate investment. A full return-on-investment analysis would need the time to adoption, depreciation, risk, cash timing and a discount rate.
+
+**Scoring.** Each indicator earns up to 30 points for progress from the standard opening value to its goal. All three goals must be met for a win. A miss is capped at 89. A win earns 90 plus up to 10 based on the unused share of discretionary funds. Discretionary funds equal the original budget minus the cheapest complete path. The review tests feasible changes to one round while holding the other decisions fixed, including later consequences.
+
+**Journey.** The four chapters share consequences and retain their individual budgets. Complete files affect opening AI review coverage. Active use influences the staffing roster. Ready successors affect recovery testing. Meeting the relevant goal contributes +6 percentage points to the next chapter. A miss contributes −4. The journey shows the rounded mean score and the number of mandates achieved. Replaying a decision removes downstream choices in that run. The standalone games remain independent.
+
+**Practice.** The optional worksheets are separate sensitivity tests with illustrative numbers. Retry coverage trades off against callback capacity. The value calculator deducts platform and sampling costs from productive saved time. The roster balances learning shifts, replacement costs and service. The recovery drill counts detection, restoration and reconciliation. None alters a mission score or assumes the exercise targets are regulatory requirements.
+
 ## Audit trail and limits
 
 - [Game inputs](../src/record.js), [quarterly rules](../src/bank-model.js), [decisions](../src/decisions.js), [economy and scoring](../src/economy.js), [worked example](../src/experiment.js).
+- [Role cases](../src/missions.js), [mission engine](../src/mission-engine.js), [practice calculations](../src/exercises.js), [memo generator](../src/mission-report.js).
 - [Original campaign](ORIGINAL.md) documents the separate historical game at #original.
 
 This deterministic exercise simplifies funding, foreign exchange, liquidity, credit staging, capital deductions, taxes and human behaviour. It provides no financial or regulatory advice. It stores validated game choices locally and does not request customer or employee information.

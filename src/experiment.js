@@ -71,7 +71,7 @@ export function experiment(params,s,nested=false){
  const compare=Math.abs(r.difference)<.5?'within $1M of':amount(Math.abs(r.difference))+(r.difference>0?' more than':' less than')
  const early=r.n<8?`<p class="fine">Both paths stop at ${quarters[r.n-1]} for comparison. ${r.a.stopped?'The original plan triggered intervention.':r.b.stopped?'The alternative triggered intervention.':'That is the last decision on record.'}</p>`:''
  const lead=sample?'Follow a sample strategy over eight quarters.':'This example uses the decisions from your game.'
- const evidence=sample?`<p class="lab-public"><b>Public record.</b> ${e.evidence}</p>`:''
+ const evidence=sample?`<p class="lab-public"><b>Decision brief.</b> ${e.evidence}</p>`:''
  return {title:sample?'Worked example':'Test one change',kicker:'Independent simulation · '+snapshot,cls:'roomy lab',
  body:`<article class="story">
  <div class="lab-turns" role="group" aria-label="Choose a decision">${plan.slice(0,r.limit).map((_,j)=>`<button data-act="labTurn" data-i="${j}" aria-label="${j+1} · ${quarters[j]} · ${events[j].category}" title="${quarters[j]} · ${events[j].category}" aria-pressed="${j===r.i}">${j+1}</button>`).join('')}</div>
@@ -93,7 +93,7 @@ export function experiment(params,s,nested=false){
  <div class="ledger">${[...r.bridge,['Net income',r.difference]].map(([k,v],i)=>`<div class="detail-line${i===r.bridge.length?' total':''}"><span>${k}</span><b>${signed(v)}</b></div>`).join('')}</div></details>
  <details><summary>See the ${sample?'sample':'original'} decisions</summary>
  <div class="ledger">${plan.map(([area,pick],i)=>`<div class="detail-line${i===r.i?' total':''}"><span>${quarters[i]} · ${markets[area].city}</span><b>${events[i].options[pick].name}</b></div>`).join('')}</div></details>
- <h4>Read the original material</h4>${refs(...e.sources)}
+ <h4>Public policy context</h4>${refs(...e.sources)}
  <p class="fine">${disclosure} This exercise leaves your saved game unchanged.</p>
  </article>`,footer:btn('model','Model notes','receipt','btn soft')+btn('back',nested?'Back':'Play the game',nested?'':'game','btn primary')}
 }

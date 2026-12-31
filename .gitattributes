@@ -1,0 +1,6 @@
+# Preserve generated reports and media byte for byte on all platforms.
+*.pdf binary
+*.woff2 binary
+*.png binary
+*.webp binary
+*.jpg binary

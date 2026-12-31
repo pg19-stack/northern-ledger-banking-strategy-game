@@ -1,34 +1,20 @@
-# Northern Ledger
+# Northern Ledger V2
 
-You lead a fictional bank through eight quarters of Canadian economic history. Each turn combines one market allocation with a bank-wide response to a business problem. Players can compare forecasts and stress losses, see actual results, and export a board memo that explains the strategic trade-offs.
+## Purpose
 
-## Original game milestones
+Lead a hypothetical Canadian global systemically important bank through eight fiscal quarters. Show how a decision in one part of a bank changes the choices available to another team.
 
-- [x] Keep this game independent of the racing project. Register a new Site, prepare the toolchain and choose a Canadian banking mandate.
-- [x] Freeze and validate public economic inputs. Integrate original map art, city miniatures, and eight quarterly illustrations.
-- [x] Build the deterministic simulation, financial statements, regional exposure, scenario dependencies, forecasts, scoring and a reproducible strategy benchmark.
-- [x] Build an accessible map and industry view, keyboard and mobile controls, a strategy brief, results, an optional deeper financial view, and a board report.
-- [x] Verify every campaign path class. Balance the game with simulated policies. Test save and resume, replay, stress cases, reports, device sizes and accessibility.
-- [x] Rebuild the final package, create a standalone downloadable game, publish to the new public ChatGPT Site, and check the deployment.
+## Implementation milestones
 
-## Acceptance
+- [x] Build a six-market map, industry view, forecasts, five bank goals, two difficulty settings, local saves, sound and a board report. Preserve the original historical campaign.
+- [x] Construct a fictional FY2026 balance sheet and earnings history. Reconcile annual, quarterly, regional and segment data. Mark bank numbers, client situations and future policy paths as fictional.
+- [x] Add a December 2026 policy briefing, official source links, mortgage exercise and an eight-quarter comparison that changes one decision at a time.
+- [x] Add four illustrated roles and 16 decisions. Give each mission a budget, three goals, a team allocation, a forecast and consequences that depend on earlier work.
+- [x] Connect file quality to AI review, adoption to staffing coverage and succession readiness to recovery. Keep the linked run independent of single missions and banking campaigns.
+- [x] Add optional practice exercises for acceptance testing, AI value, staffing and service recovery. Include live calculations and a useful explanation of a successful solution.
+- [x] Support replay from any completed decision and standalone print-ready board memos.
+- [x] Verify game rules, budget feasibility, difficulty, keyboard and touch input, screen sizes, offline use, saved decisions, accessibility and exported materials.
 
-A new visitor can play without signing up or entering personal details. Market concentration, interest margins, provision charges and retained earnings affect later choices. Actual public observations are separated from invented scenarios and forecasts. Results can be explained through a profit bridge and target scorecard. The downloadable release must open offline. The game must not imply an employer affiliation or rely on private business data.
+## Release checks
 
-## Original release checks
-
-- All 12 simulation tests and 10 Playwright scenarios passed. The browser tests loaded the standalone game in offline Chromium and exercised keyboard controls, emulated touch, rotate and resize, the full campaign, intervention, scorekeeping, forecasts, comparisons, decision replay and memo export.
-- Layout checks covered 17 viewport sizes from 320 × 568 to 1920 × 1080. Automated axe checks covered seven screens. No physical mobile devices were used.
-- A seeded balance run sampled 50,000 strategies in each mode. A separate print review covered four endings, including a loss and an early intervention.
-- [Public game](https://northern-ledger.gargpulkit19.chatgpt.site/) published on 30 December 2026. Each of the 15 public files returned HTTP 200 and matched the production build byte for byte without sign-in.
-
-## Canadian G-SIB case edition · 30 December 2026
-
-The default campaign uses fictional Canadian banking figures and dated public economic data. The original game keeps a separate save.
-
-- [x] Review public policy, labour-market data and the December interest rate decision.
-- [x] Reconcile the six regional books and the bank's annual and quarterly results.
-- [x] Build eight linked decisions, forecast sensitivities, a first-year review and a final report.
-- [x] Separate the fictional case from the public policy briefing and source notes.
-- [x] Compare one changed response over a matched horizon and explain the difference in earnings.
-- [x] Verify the accounting, controls, difficulty, accessibility and offline reports.
+Build both formats from the same code. Recreate the preview and documentation from the tested game. Check source citations, fictional labels, public assets and downloads. Keep public paths stable for existing links. Confirm deployment and compare the released files with the tested build.

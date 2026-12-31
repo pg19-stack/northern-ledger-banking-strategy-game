@@ -1,0 +1,52 @@
+@import "./board.css";
+@import "./desk.css";
+@import "./sheets.css";
+@import "./small.css";
+@import "./case.css";
+@font-face{font-family:DM;src:url("./fonts/dm.woff2") format("woff2");font-weight:100 1000;font-style:normal;font-display:swap}
+@font-face{font-family:Ledger;src:url("./fonts/news.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+:root{
+ --deep:#0b3339; --night:#0b3035; --ink:#123037; --body:#42595d; --muted:#5c7071;
+ --green:#006b59; --jade:#006555; --field:#e6f4ee; --gold:#ffd078; --brass:#946122;
+ --warm:#fbfaf5; --paper:#fffefa; --border:#d7ddd8; --red:#b34331;
+ --serif:Ledger,Georgia,serif; --sans:DM,system-ui,sans-serif;
+ font-family:var(--sans);font-synthesis:none;color:var(--ink);background:var(--warm);font-size:100%;
+ -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; -webkit-text-size-adjust:100%;
+}
+*{box-sizing:border-box}
+html,body,h1,h2,h3,p,ul,figure{margin:0}
+body{min-width:300px}
+button,input,a,select{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+button{border:0;cursor:pointer;background:transparent;padding:0;line-height:1.25;touch-action:manipulation}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,a:focus-visible,[tabindex="0"]:focus-visible,summary:focus-visible{outline:3px solid #d49211;outline-offset:4px}
+a{color:var(--green);text-underline-offset:3px}
+h1,h2,h3{line-height:1.12;color:var(--ink)}
+h1,h2{font-family:var(--serif);font-weight:610;letter-spacing:-.038em}
+h3{font-size:1.08rem;letter-spacing:-.02em}
+p,li{line-height:1.5}
+p{color:var(--body)}
+strong,b{font-weight:690}
+svg{display:block;max-width:100%}
+.icon{display:inline-block;flex-shrink:0;vertical-align:middle}
+[hidden]{display:none!important}
+::selection{background:#a3ded4;color:#133438}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+.sr-only{position:absolute!important;overflow:hidden!important;clip-path:inset(50%);height:1px;width:1px;padding:0;border:0;margin:-1px;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){#sheet[open],.gulls,.city[aria-pressed=true] .aura::after{animation:none!important}}
+@media print{
+ html:root{background:white}
+ #sheet .memo .record{display:grid;grid-template-columns:4.55rem 2.2fr 2.25fr .7fr 1.1fr;gap:.4rem;align-items:center;min-height:0;padding-block:4.5pt;font-size:9pt}
+ #sheet .memo .record .when,#sheet .memo .record small{font-size:8.5pt;margin:0}
+ #sheet .record .what,#sheet .record .earned{display:contents}
+ #sheet .record .earned *{text-align:right;white-space:nowrap}
+ #sheet .memo .timeline{break-inside:avoid}
+ #sheet .memo .goal-row{padding-block:4pt}
+ #sheet .memo .stress-card,#sheet .memo .stress-card h3{margin-top:0}
+ #sheet .memo .stress-card::before{content:"Northern Ledger   /   Scenario review";font:600 21pt var(--serif);display:block;margin-bottom:10pt}
+ #sheet .memo .stress-card p,#sheet .memo .revision p{font-size:10pt}
+ #sheet .memo .revision{padding:9pt}
+ #sheet .memo .revision h3{margin-top:0}
+ #sheet .memo .comparison>div{padding:7pt}
+ #sheet .memo .attribution{font-size:9pt;padding-top:6pt;margin-top:8pt}
+}
